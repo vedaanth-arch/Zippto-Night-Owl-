@@ -98,9 +98,7 @@ Each answer links directly to its SQL query, output, explanation and validation 
 
 ## Live dashboard
 
-**Power BI report:** Public viewing link pending final sharing and validation.
-
-<!-- Insert the verified public Power BI report URL here once published. Do not use the private workspace editing URL. -->
+https://zippto-night-owl-analytics-portfolio.berrymockingbird4096.chatgpt.site/
 
 The report is organized around executive performance, city/store economics and customer/experiment behaviour. Before submission, verify the IST hour-band, city, week and experiment-group filters, dynamic contribution margin and drill-down against the cleaned SQL results.
 
